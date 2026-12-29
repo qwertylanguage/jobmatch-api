@@ -1,0 +1,6 @@
+*
+!requirements.txt
+!main.py
+!database.py
+!services
+**/__pycache__
